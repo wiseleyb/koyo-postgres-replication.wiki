@@ -17,6 +17,8 @@ class User < ApplicationRecord
   # This needs to be REALLY fast if you have a lot of db traffic
   # For example: if you're doing something like calling an API from this
   # method you should async it (put it in Sidekiq, ActiveJob, etc)
+  # See DataRow spec for info on what row contains
+  # https://github.com/wiseleyb/koyo-postgres-replication/wiki/Koyo::Repl::DataRow-data-spec
   def self.handle_replication(row)
     puts row.to_yaml
   end
