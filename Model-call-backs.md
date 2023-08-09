@@ -2,6 +2,8 @@ There are two ways to find out about replication events. One is a global handler
 
 In the example below `handle_replication` will be called whenever the `users` table has a create/update/delete event
 
+See [DataRow spec](https://github.com/wiseleyb/koyo-postgres-replication/wiki/Koyo::Repl::DataRow-data-spec) for what `row` contains
+
 ```Ruby
 class User < ApplicationRecord
   include Koyo::Repl::Mod
@@ -15,7 +17,6 @@ class User < ApplicationRecord
   # This needs to be REALLY fast if you have a lot of db traffic
   # For example: if you're doing something like calling an API from this
   # method you should async it (put it in Sidekiq, ActiveJob, etc)
-  # See [DataRow spec](https://github.com/wiseleyb/koyo-postgres-replication/wiki/Koyo::Repl::DataRow-data-spec) for what `row` contains
   def self.handle_replication(row)
     puts row.to_yaml
   end
