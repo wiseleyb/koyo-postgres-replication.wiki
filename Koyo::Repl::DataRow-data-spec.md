@@ -1,5 +1,19 @@
 We pass `row` to `app/models/koyo_repl_handler_service#koyo_handle_all_replication` and any model [that has registered a callback](https://github.com/wiseleyb/koyo-postgres-replication/wiki/Model-call-backs). We have a helper class - but the raw data is available as well. Here are some examples:
 
+We wrap `row` in `Koyo::Repl::DataRow` just to help with parsing a bit. See raw examples of data returned from Postgres below
+
+```
+dr = Koyo::Repl::DataRow.new(raw_json_from_postgres) # see examples below
+dr.row       # raw json from Postgres
+dr.kind      # inster/update/delete
+dr.table     # table being changed
+dr.id        # id of table being changed
+dr.id_type   # integer or uuid
+dr.columns   # all columns from table (array)
+dr.column_types # all types for all columns from table (array - indexes to dr.columns)
+dr.values.   # all values from table (array - indexes to dr.columns)
+```
+
 # Examples of data from Postgres Replication Slots
 
 ## Create
