@@ -27,5 +27,7 @@ alias dcrspec='docker-compose run web bundle exec rspec'
 Assuming you have [Docker](https://docs.docker.com/desktop/install/mac-install/) installed on your system and running you should just be able to run the following commands (using aliases above)
 
 Build the image: `dcbuild`
+
 Run specs: `dcrspec`
+
 Run rubocop: `dccop`
