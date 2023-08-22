@@ -29,8 +29,8 @@ Assuming you have [Docker](https://docs.docker.com/desktop/install/mac-install/)
 
 Build the image: `dcbuild`
 
-Run console: `dcbundle console`
-
-Run specs: `dcrspec`
-
-Run rubocop: `dccop`
+Run 
+* console: `dcbundle console`
+* run postgres-client: `dcpsql`
+* specs: `dcrspec`
+* rubocop: `dccop`
