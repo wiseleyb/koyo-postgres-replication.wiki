@@ -5,7 +5,7 @@ If you're working on the gem using docker might be easiest.
 Some aliases used 
 
 ```
-alias dcbundle='docker-compose run web bundle install'
+alias dcbundle='docker-compose run web bundle'
 alias dccomp='docker-compose'
 alias dccop='docker-compose run web rubocop'
 alias dcup='docker-compose up'
@@ -27,6 +27,8 @@ alias dcrspec='docker-compose run web bundle exec rspec'
 Assuming you have [Docker](https://docs.docker.com/desktop/install/mac-install/) installed on your system and running you should just be able to run the following commands (using aliases above)
 
 Build the image: `dcbuild`
+
+Run console: `dcbundle console`
 
 Run specs: `dcrspec`
 
