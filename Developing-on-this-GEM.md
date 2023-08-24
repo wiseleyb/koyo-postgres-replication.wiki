@@ -25,4 +25,6 @@ For complex testing/hacking - use one of the [sample apps](https://github.com/wi
 gem 'koyo-postgres-replication', path: '../../koyo/koyo-postgres-replication'
 ```
 
-TODO: Flush this out more
+# Getting started with Docker
+
+If you prefer docker (sometimes easier if you work with multiple Rails versions on your system, especially older ones) [see the wiki page for Docker](https://github.com/wiseleyb/koyo-postgres-replication/wiki/Docker)
